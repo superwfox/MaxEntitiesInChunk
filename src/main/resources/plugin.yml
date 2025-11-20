@@ -1,0 +1,9 @@
+name: MaxEntitiesInChunk
+version: '8'
+main: sudark2.Sudark.maxEntitiesInChunk.MaxEntitiesInChunk
+api-version: '1.20'
+commands:
+  LimitEntitiesInChunk:
+    description: Sets the max entities in a chunk
+    usage: <player> <amount>
+    aliases: [ leic ]
